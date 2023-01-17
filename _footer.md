@@ -9,8 +9,8 @@ Further Information can be found here:
 Wikis:
 
 * [BMSC-App-Wiki](https://github.com/Pandora-IsoMemo/bmsc-app/wiki)
-* Bpred
-* iso-app
-* osteo-bior
-* plotr
-* ressources
+* [Bpred-App-Wiki](https://github.com/Pandora-IsoMemo/bpred/wiki)
+* [Iso-App-Wiki](https://github.com/Pandora-IsoMemo/iso-app/wiki)
+* [OsteoBioR-App-Wiki](https://github.com/Pandora-IsoMemo/osteo-bior/wiki)
+* [PlotR-App-Wiki](https://github.com/Pandora-IsoMemo/plotr/wiki)
+* [ReSources-App-Wiki](https://github.com/Pandora-IsoMemo/resources/wiki)
