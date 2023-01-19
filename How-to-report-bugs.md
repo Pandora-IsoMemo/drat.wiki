@@ -1,5 +1,5 @@
 If you have issues installing the packages, please read the FAQ section first. If the FAQ can't
-provide you with an solution to your problem. please create an issue with the package name and 
+provide you with a solution to your problem, please create an issue with the package name and 
 what steps you have already done, preferably as descriptive as possible (screenshots, etc.). We
 will get back to you as soon as we can to solve the issue.
 
